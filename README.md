@@ -109,7 +109,7 @@ Explore my portfolio and development journey.
 
 ---
 
-## 📊 GitHub Statistics
+<!--   ## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -120,7 +120,7 @@ Explore my portfolio and development journey.
 <img width="90%" src="https://streak-stats.demolab.com?user=Rasika100&theme=tokyonight&hide_border=true"/>
 
 </div>
-
+-->
 ---
 
 <div align="center">
