@@ -9,7 +9,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Rasika100-181717?style=for-the-badge&logo=github)](https://github.com/Rasika100)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Rasika100&style=for-the-badge&color=6C63FF)](https://github.com/Rasika100)
 
 </div>
 
